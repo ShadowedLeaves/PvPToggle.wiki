@@ -1,1 +1,1 @@
-Welcome to the PvPToggle wiki!
+PvP Toggle Wiki --> https://github.com/ShadowedLeaves/PvPToggle/wiki/PvP-Toggle
